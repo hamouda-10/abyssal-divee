@@ -1,0 +1,8 @@
+{
+  "name": "ABYSSAL — Dive the Deep",
+  "description": "Deep-sea expedition studio hero featuring vintage engraving collage art and an interactive WebGL2 liquid ink-reveal cursor trail.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
